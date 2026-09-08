@@ -45,8 +45,10 @@ Face detection and landmark extraction (MediaPipe Face Mesh, 478 landmarks)
  │
  ▼
 Feature computation (NumPy: EAR, MAR, head tilt / nod / yaw)
+
  │
  ▼
+ 
 Detection layer (thresholds + frame counters + hysteresis)
  │ ├── Drowsy? EAR below threshold for N consecutive frames
  │ ├── Yawning? MAR above calibrated baseline for N frames
